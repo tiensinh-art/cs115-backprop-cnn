@@ -1,0 +1,6 @@
+gradient_check_eps=1.15e-08
+thoi_gian_huan_luyen_s=188.7
+epoch_tot_nhat=16
+auc_val_tot_nhat=0.9902
+TEST: acc=86.70 sens=93.08 spec=76.07 auc=0.9171
+TP=363 FN=27 FP=56 TN=178
