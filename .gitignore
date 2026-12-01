@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+viem_phoi/data/
+.ipynb_checkpoints/
